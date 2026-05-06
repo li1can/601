@@ -1,0 +1,32 @@
+[
+{
+  "directory": "D:/project601/601/RoutePlanning/build",
+  "command": "E:\\MYSY2\\ucrt64\\bin\\g++.exe  @CMakeFiles/RoutePlanningCore.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\RoutePlanningCore.dir\\sourceCode\\src\\MapManager.cpp.obj -c D:\\project601\\601\\RoutePlanning\\sourceCode\\src\\MapManager.cpp",
+  "file": "D:/project601/601/RoutePlanning/sourceCode/src/MapManager.cpp",
+  "output": "CMakeFiles/RoutePlanningCore.dir/sourceCode/src/MapManager.cpp.obj"
+},
+{
+  "directory": "D:/project601/601/RoutePlanning/build",
+  "command": "E:\\MYSY2\\ucrt64\\bin\\g++.exe  @CMakeFiles/RoutePlanningCore.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\RoutePlanningCore.dir\\sourceCode\\src\\Plane.cpp.obj -c D:\\project601\\601\\RoutePlanning\\sourceCode\\src\\Plane.cpp",
+  "file": "D:/project601/601/RoutePlanning/sourceCode/src/Plane.cpp",
+  "output": "CMakeFiles/RoutePlanningCore.dir/sourceCode/src/Plane.cpp.obj"
+},
+{
+  "directory": "D:/project601/601/RoutePlanning/build",
+  "command": "E:\\MYSY2\\ucrt64\\bin\\g++.exe  @CMakeFiles/RoutePlanningCore.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\RoutePlanningCore.dir\\sourceCode\\src\\RRTPlanner.cpp.obj -c D:\\project601\\601\\RoutePlanning\\sourceCode\\src\\RRTPlanner.cpp",
+  "file": "D:/project601/601/RoutePlanning/sourceCode/src/RRTPlanner.cpp",
+  "output": "CMakeFiles/RoutePlanningCore.dir/sourceCode/src/RRTPlanner.cpp.obj"
+},
+{
+  "directory": "D:/project601/601/RoutePlanning/build",
+  "command": "E:\\MYSY2\\ucrt64\\bin\\g++.exe  @CMakeFiles/RoutePlanningDemo.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\RoutePlanningDemo.dir\\sourceCode\\src\\main.cpp.obj -c D:\\project601\\601\\RoutePlanning\\sourceCode\\src\\main.cpp",
+  "file": "D:/project601/601/RoutePlanning/sourceCode/src/main.cpp",
+  "output": "CMakeFiles/RoutePlanningDemo.dir/sourceCode/src/main.cpp.obj"
+},
+{
+  "directory": "D:/project601/601/RoutePlanning/build",
+  "command": "E:\\MYSY2\\ucrt64\\bin\\g++.exe  @CMakeFiles/RoutePlanningDemo.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\RoutePlanningDemo.dir\\sourceCode\\src\\Visualizer.cpp.obj -c D:\\project601\\601\\RoutePlanning\\sourceCode\\src\\Visualizer.cpp",
+  "file": "D:/project601/601/RoutePlanning/sourceCode/src/Visualizer.cpp",
+  "output": "CMakeFiles/RoutePlanningDemo.dir/sourceCode/src/Visualizer.cpp.obj"
+}
+]

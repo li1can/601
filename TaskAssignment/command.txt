@@ -1,0 +1,12 @@
+Remove-Item -Recurse -Force build
+
+cmake -B build -G "MinGW Makefiles"
+
+cmake --build build
+
+.\build\MyExecutable.exe
+
+
+g++ E:\MyProject\src\main.cpp E:\MyProject\src\userCode.cpp E:\MyProject\src\test.cpp E:\MyProject\src\DataTypes.cpp E:\MyProject\src\JsonUtils.cpp E:\MyProject\src\KalmanFilter.cpp E:\MyProject\src\PerceptionLayer.cpp E:\MyProject\src\PlanningLayer.cpp E:\MyProject\src\ManagementLayer.cpp -I E:\MyProject\eigen\eigen-3.4.0 -I E:\MyProject\include -std=c++11 -o E:\MyProject\war_simulation.exe
+
+E:\MyProject\war_simulation.exe

@@ -1,0 +1,2 @@
+E:\MYSY2\ucrt64\bin\ar.exe qc libRoutePlanningCore.a CMakeFiles/RoutePlanningCore.dir/sourceCode/src/MapManager.cpp.obj CMakeFiles/RoutePlanningCore.dir/sourceCode/src/Plane.cpp.obj CMakeFiles/RoutePlanningCore.dir/sourceCode/src/RRTPlanner.cpp.obj
+E:\MYSY2\ucrt64\bin\ranlib.exe libRoutePlanningCore.a

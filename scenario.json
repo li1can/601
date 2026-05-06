@@ -1,0 +1,88 @@
+{
+    "scenarioName": "RedBlue_Confrontation_Alpha",
+    "description": "红蓝对抗全要素仿真注入接口标准模板文件",
+    
+    "environment": {
+        "weatherSeverity": 0.2,
+        "visibility": 0.8,
+        "windSpeed": 5.0,
+        "windDirection": 90.0,
+        "electronicJam": 0.1
+    },
+
+    "ownUnits": [
+        {
+            "id": "Friend_1",
+            "type": "YJ",
+            "position": { "x": 0.0, "y": 0.0, "z": 8000.0 },
+            "velocity": { "x": 250.0, "y": 0.0, "z": 0.0 },
+            "ammunition": 0,
+            "fuel": 100.0,
+            "status": "ready"
+        },
+        {
+            "id": "Friend_2",
+            "type": "ZDJ",
+            "position": { "x": 1000.0, "y": 500.0, "z": 6000.0 },
+            "velocity": { "x": 300.0, "y": 0.0, "z": 0.0 },
+            "ammunition": 8,
+            "fuel": 95.0,
+            "status": "ready"
+        }
+    ],
+
+    "enemyTargets": [
+        {
+            "id": "Enemy_1",
+            "type": "Y",
+            "position": { "x": 40000.0, "y": 1000.0, "z": 7000.0 },
+            "velocity": { "x": -200.0, "y": 0.0, "z": 0.0 },
+            "threatLevel": 0.85,
+            "strategicValue": 90.0
+        },
+        {
+            "id": "Enemy_2",
+            "type": "Z",
+            "position": { "x": 42000.0, "y": -2000.0, "z": 6500.0 },
+            "velocity": { "x": -180.0, "y": 10.0, "z": 0.0 },
+            "threatLevel": 0.6,
+            "strategicValue": 50.0
+        }
+    ],
+
+    "weaponConfigs": [
+        {
+            "weaponType": "PL-15",
+            "maxRange": 150000.0,
+            "minRange": 2000.0,
+            "hitProbability": 0.85,
+            "guidanceType": "Active_Radar",
+            "applicableTargets": ["Y", "Z", "W"]
+        }
+    ],
+
+    "formationGroups": [
+        {
+            "groupId": "Alpha_Flight",
+            "commanderId": "Friend_1",
+            "members": ["Friend_2", "Friend_3"],
+            "formationType": "V_Shape",
+            "spacing": 500.0
+        }
+    ],
+
+    "tacticalRules": [
+        {
+            "ruleId": "TR_001",
+            "triggerCondition": "distance(Enemy, Commander) < 50000",
+            "action": "executeMicroEngagement",
+            "priority": 1
+        },
+        {
+            "ruleId": "TR_002",
+            "triggerCondition": "fuel < 20.0",
+            "action": "Return_To_Base",
+            "priority": 0
+        }
+    ]
+}

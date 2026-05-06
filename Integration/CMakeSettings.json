@@ -1,0 +1,88 @@
+{
+  "configurations": [
+    {
+      "name": "x64-Debug",
+      "generator": "Ninja",
+      "configurationType": "Debug",
+      "inheritEnvironments": [ "msvc_x64_x64" ],
+      "buildRoot": "${projectDir}\\out\\build\\${name}",
+      "installRoot": "${projectDir}\\out\\install\\${name}",
+      "cmakeToolchain": "E:/Business/cppEnv/vcpkg/scripts/buildsystems/vcpkg.cmake",
+      "cmakeCommandArgs": "",
+      "buildCommandArgs": "",
+      "ctestCommandArgs": "",
+      "environments": [
+        {
+          "INCLUDE": "E:\\Business\\VisualStudio\\VisualStudio2022\\VC\\Tools\\MSVC\\14.44.35207\\include;E:\\Business\\VisualStudio\\VisualStudio2022\\VC\\Tools\\MSVC\\14.44.35207\\ATLMFC\\include;E:\\Business\\VisualStudio\\VisualStudio2022\\VC\\Auxiliary\\VS\\include;E:\\Windows Kits\\10\\include\\10.0.26100.0\\ucrt;E:\\Windows Kits\\10\\include\\10.0.26100.0\\um;E:\\Windows Kits\\10\\include\\10.0.26100.0\\shared;E:\\Windows Kits\\10\\include\\10.0.26100.0\\winrt;E:\\Windows Kits\\10\\include\\10.0.26100.0\\cppwinrt",
+          "LIB": "E:\\Business\\VisualStudio\\VisualStudio2022\\VC\\Tools\\MSVC\\14.44.35207\\ATLMFC\\lib\\x64;E:\\Business\\VisualStudio\\VisualStudio2022\\VC\\Tools\\MSVC\\14.44.35207\\lib\\x64;E:\\Windows Kits\\10\\lib\\10.0.26100.0\\ucrt\\x64;E:\\Windows Kits\\10\\lib\\10.0.26100.0\\um\\x64",
+          "LIBPATH": "E:\\Business\\VisualStudio\\VisualStudio2022\\VC\\Tools\\MSVC\\14.44.35207\\ATLMFC\\lib\\x64;E:\\Business\\VisualStudio\\VisualStudio2022\\VC\\Tools\\MSVC\\14.44.35207\\lib\\x64;E:\\Windows Kits\\10\\UnionMetadata\\10.0.26100.0;E:\\Windows Kits\\10\\References\\10.0.26100.0",
+          "PATH": "E:\\Business\\VisualStudio\\VisualStudio2022\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64;E:\\Windows Kits\\10\\bin\\10.0.26100.0\\x64;${env.PATH}"
+        }
+      ],
+      "variables": [
+        {
+          "name": "CMAKE_C_COMPILER",
+          "value": "E:/Business/VisualStudio/VisualStudio2022/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/cl.exe",
+          "type": "FILEPATH"
+        },
+        {
+          "name": "CMAKE_CXX_COMPILER",
+          "value": "E:/Business/VisualStudio/VisualStudio2022/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/cl.exe",
+          "type": "FILEPATH"
+        },
+        {
+          "name": "CMAKE_RC_COMPILER",
+          "value": "E:/Windows Kits/10/bin/10.0.26100.0/x64/rc.exe",
+          "type": "FILEPATH"
+        },
+        {
+          "name": "CMAKE_MT",
+          "value": "E:/Windows Kits/10/bin/10.0.26100.0/x64/mt.exe",
+          "type": "FILEPATH"
+        }
+      ]
+    },
+    {
+      "name": "x64-Release",
+      "generator": "Ninja",
+      "configurationType": "Release",
+      "buildRoot": "${projectDir}\\out\\build\\${name}",
+      "installRoot": "${projectDir}\\out\\install\\${name}",
+      "cmakeToolchain": "E:/Business/cppEnv/vcpkg/scripts/buildsystems/vcpkg.cmake",
+      "cmakeCommandArgs": "",
+      "buildCommandArgs": "",
+      "ctestCommandArgs": "",
+      "inheritEnvironments": [ "msvc_x64_x64" ],
+      "environments": [
+        {
+          "INCLUDE": "E:\\Business\\VisualStudio\\VisualStudio2022\\VC\\Tools\\MSVC\\14.44.35207\\include;E:\\Business\\VisualStudio\\VisualStudio2022\\VC\\Tools\\MSVC\\14.44.35207\\ATLMFC\\include;E:\\Business\\VisualStudio\\VisualStudio2022\\VC\\Auxiliary\\VS\\include;E:\\Windows Kits\\10\\include\\10.0.26100.0\\ucrt;E:\\Windows Kits\\10\\include\\10.0.26100.0\\um;E:\\Windows Kits\\10\\include\\10.0.26100.0\\shared;E:\\Windows Kits\\10\\include\\10.0.26100.0\\winrt;E:\\Windows Kits\\10\\include\\10.0.26100.0\\cppwinrt",
+          "LIB": "E:\\Business\\VisualStudio\\VisualStudio2022\\VC\\Tools\\MSVC\\14.44.35207\\ATLMFC\\lib\\x64;E:\\Business\\VisualStudio\\VisualStudio2022\\VC\\Tools\\MSVC\\14.44.35207\\lib\\x64;E:\\Windows Kits\\10\\lib\\10.0.26100.0\\ucrt\\x64;E:\\Windows Kits\\10\\lib\\10.0.26100.0\\um\\x64",
+          "LIBPATH": "E:\\Business\\VisualStudio\\VisualStudio2022\\VC\\Tools\\MSVC\\14.44.35207\\ATLMFC\\lib\\x64;E:\\Business\\VisualStudio\\VisualStudio2022\\VC\\Tools\\MSVC\\14.44.35207\\lib\\x64;E:\\Windows Kits\\10\\UnionMetadata\\10.0.26100.0;E:\\Windows Kits\\10\\References\\10.0.26100.0",
+          "PATH": "E:\\Business\\VisualStudio\\VisualStudio2022\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64;E:\\Windows Kits\\10\\bin\\10.0.26100.0\\x64;${env.PATH}"
+        }
+      ],
+      "variables": [
+        {
+          "name": "CMAKE_C_COMPILER",
+          "value": "E:/Business/VisualStudio/VisualStudio2022/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/cl.exe",
+          "type": "FILEPATH"
+        },
+        {
+          "name": "CMAKE_CXX_COMPILER",
+          "value": "E:/Business/VisualStudio/VisualStudio2022/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/cl.exe",
+          "type": "FILEPATH"
+        },
+        {
+          "name": "CMAKE_RC_COMPILER",
+          "value": "E:/Windows Kits/10/bin/10.0.26100.0/x64/rc.exe",
+          "type": "FILEPATH"
+        },
+        {
+          "name": "CMAKE_MT",
+          "value": "E:/Windows Kits/10/bin/10.0.26100.0/x64/mt.exe",
+          "type": "FILEPATH"
+        }
+      ]
+    }
+  ]
+}
